@@ -1,0 +1,22 @@
+e. Test Routes Using Browser or Postman
+Browser
+
+Open the following URLs:
+
+    http://localhost:3000/
+    http://localhost:3000/about
+    http://localhost:3000/contact
+    http://localhost:3000/student
+Postman
+Open Postman.
+Select GET request.
+Enter the URL:
+    http://localhost:3000/student
+Click Send.
+Output
+    {
+    "id": 101,
+    "name": "Aman",
+    "course": "MERN Stack",
+    "city": "Mahad"
+    }

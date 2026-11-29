@@ -1,0 +1,46 @@
+7. MongoDB Basics (Using MongoDB Atlas & Arrow Functions)
+a. Create a MongoDB Atlas Account and Connect
+Step 1: Create MongoDB Atlas Account
+
+Go to:
+
+https://www.mongodb.com/cloud/atlas/register
+
+Create a free account.
+
+Step 2: Create a Free Cluster
+Click Create
+Choose Free (M0) Cluster
+Select any cloud provider (AWS)
+Choose the nearest region
+Click Create Deployment
+Step 3: Create Database User
+Go to Security → Database Access
+Click Add New Database User
+Username: admin
+Password: admin123 (or your own password)
+Click Create User
+Step 4: Allow Network Access
+Go to Security → Network Access
+Click Add IP Address
+Select
+Allow Access from Anywhere (0.0.0.0/0)
+Step 5: Get Connection String
+
+Click
+
+Connect
+→ Drivers
+→ Node.js
+
+Copy connection string.
+
+Example
+
+mongodb+srv://admin:<password>@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
+
+Replace
+
+<password>
+
+with your database password.

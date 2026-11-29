@@ -1,0 +1,32 @@
+10. Full Stack Execution and Validation (React + Node.js + Express + MongoDB Atlas)
+Folder Structure
+MERN-CRUD/
+│
+├── backend/
+│   ├── db.js
+│   ├── server.js
+│   ├── package.json
+│
+└── frontend/
+    ├── src/
+    │   ├── App.jsx
+    │   ├── main.jsx
+    │   └── index.css
+    ├── package.json
+
+Backend
+Install Packages
+npm init -y
+npm install express mongodb cors
+
+Frontend
+Install Packages
+npm create vite@latest frontend
+
+cd frontend
+
+npm install
+
+npm install axios
+
+npm run dev

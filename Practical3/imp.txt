@@ -1,0 +1,11 @@
+Folder Structure
+my-react-app/
+│
+├── src/
+│   ├── App.jsx
+│   ├── Student.jsx
+│   ├── App.css
+│   ├── main.jsx
+│
+├── package.json
+├── vite.config.js

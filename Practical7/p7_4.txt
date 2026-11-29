@@ -1,0 +1,15 @@
+d. View Records from Collection
+
+Open
+
+Atlas
+→ Browse Collections
+→ students
+
+Output
+
+----------------------------------------
+Name    Age   Course   City
+----------------------------------------
+Aman     22   MERN     Mahad
+Rahul    23   BCA      Mumbai

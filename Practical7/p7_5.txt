@@ -1,0 +1,35 @@
+e. Update and Delete Records
+Update Record
+
+Search
+
+Aman
+
+Click Edit
+
+Change
+
+Course
+
+MERN
+
+to
+
+MERN Stack
+
+Save.
+
+Delete Record
+
+Click
+
+Delete
+
+for Rahul's document.
+
+Output
+
+---------------------------------------
+Name    Age   Course
+---------------------------------------
+Aman     22   MERN Stack

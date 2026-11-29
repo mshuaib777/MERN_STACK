@@ -1,0 +1,9 @@
+Backend Setup
+Step 1: Create Backend
+mkdir backend
+cd backend
+npm init -y
+
+Install Packages
+
+npm install express mongodb cors

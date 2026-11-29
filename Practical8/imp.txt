@@ -1,0 +1,26 @@
+8. API Creation and Integration (Express + React + MongoDB Atlas)
+
+Using ES6 Arrow Functions
+
+Folder Structure
+mern-api/
+│
+├── backend/
+│   ├── server.js
+│   ├── db.js
+│   ├── package.json
+│
+└── frontend/
+    ├── src/
+    │   ├── App.jsx
+    │   └── main.jsx
+    ├── package.json
+Backend Setup
+Step 1: Create Backend
+mkdir backend
+cd backend
+npm init -y
+
+Install Packages
+
+npm install express mongodb cors

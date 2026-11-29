@@ -1,0 +1,34 @@
+5. React Routing and Data Handling
+a. Install and configure React Router in the React application
+Step 1: Install React Router
+npm install react-router-dom
+Step 2: Install Axios
+npm install axios
+Folder Structure
+my-react-app/
+│
+├── src/
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── About.jsx
+│   │   └── Users.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│
+├── package.json
+
+
+Complete Folder Structure
+my-react-app/
+│
+├── src/
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── About.jsx
+│   │   └── Users.jsx
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── index.css
+│   │
+├── package.json

@@ -1,0 +1,15 @@
+Frontend Setup
+Create React Project
+npm create vite@latest frontend
+
+Select
+
+React
+JavaScript
+
+Install Packages
+
+cd frontend
+npm install
+npm install axios
+npm run dev

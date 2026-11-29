@@ -1,0 +1,17 @@
+b. Create Database and Collection
+
+Open Atlas → Browse Collections
+
+Click
+
+Create Database
+
+Database Name
+
+    collegeDB
+
+Collection Name
+
+    students
+
+Click Create

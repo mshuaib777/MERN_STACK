@@ -1,0 +1,33 @@
+1. Environment Setup and JavaScript Basics
+a. Install Node.js and Visual Studio Code, and Verify Installation
+Step 1: Install Node.js
+
+Download and install Node.js from:
+https://nodejs.org
+
+Step 2: Install Visual Studio Code
+
+Download VS Code from:
+https://code.visualstudio.com
+
+Step 3: Verify Installation
+
+Open Command Prompt or Terminal.
+
+node -v
+
+Example Output:
+
+v22.5.1
+
+Check npm version:
+
+npm -v
+
+Example:
+
+10.8.2
+
+Check VS Code:
+
+code --version

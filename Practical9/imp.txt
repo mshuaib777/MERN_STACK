@@ -1,0 +1,15 @@
+Use these APIs:
+
+Practical	Method	API	Description
+a	POST	/users	Add User
+b	POST	/users	React Form sends data
+c	GET	/users	Retrieve Users
+d	PUT	/users/:id	Update User
+e	DELETE	/users/:id	Delete User
+f	GET	/users	Display Updated Users
+Backend Folder Structure
+backend/
+│
+├── server.js
+├── db.js
+├── package.json

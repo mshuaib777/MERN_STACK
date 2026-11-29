@@ -1,0 +1,11 @@
+my-react-app/
+│
+├── src/
+│   ├── App.jsx
+│   ├── Header.jsx
+│   ├── Footer.jsx
+│   ├── Student.jsx
+│   ├── main.jsx
+│
+├── package.json
+├── vite.config.js

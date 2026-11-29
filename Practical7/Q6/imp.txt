@@ -1,0 +1,15 @@
+f. Connect MongoDB Atlas with Node.js
+Step 1: Create Project
+mkdir mongodb-app
+cd mongodb-app
+Step 2: Initialize Node
+npm init -y
+Step 3: Install MongoDB Driver
+npm install mongodb
+Project Structure
+mongodb-app/
+│
+├── node_modules/
+├── package.json
+├── package-lock.json
+└── app.js
